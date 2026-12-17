@@ -7,19 +7,19 @@ class BankAccount:
         self.balance += money
         print("Amount deposited:", money, "\nNew Balance:", self.balance)
 
-    def withdrawl(self, withdrawl_amount):
-        if self.balance >= withdrawl_amount: 
-            self.balance -= withdrawl_amount
-            print("Withdrew:", withdrawl_amount, "\nBalance remaining:", self.balance)
+    def Withdrawal(self, Withdrawal_amount):
+        if self.balance >= Withdrawal_amount: 
+            self.balance -= Withdrawal_amount
+            print("Withdrew:", Withdrawal_amount, "\nBalance remaining:", self.balance)
         else:
-            print("Sorry, you do not have that much money to withdrawl: ")
+            print("Sorry, you do not have that much money to Withdrawal: ")
 
 user1 = BankAccount("John", 0)
 
-response = input("Welcome! \nWould you like to Withdrawl, Deposit, Check Balance or Exit? ")
+response = input("Welcome! \nWould you like to Withdrawal, Deposit, Check Balance or Exit? ")
 while response != "Exit":
-    if response == "Withdrawl":
-        user1.withdrawl(int(input("Please select the amount you would like to withdrawl: ")))
+    if response == "Withdrawal":
+        user1.Withdrawal(int(input("Please select the amount you would like to Withdrawal: ")))
     elif response == "Deposit":
         user1.deposit(int(input("Please enter the amount you would like to deposit: ")))
     elif response == "Check Balance":
