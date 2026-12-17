@@ -4,10 +4,14 @@ class BankAccount:
         self.balance = balance
 
     def deposit(self, money):
+        while money < 0:
+            money = int(input("Invalid, please enter a new number: "))
         self.balance += money
         print("Amount deposited:", money, "\nNew Balance:", self.balance)
 
     def Withdrawal(self, Withdrawal_amount):
+        while Withdrawal_amount < 0:
+            Withdrawal_amount = int(input("Invalid, please enter a new number: "))
         if self.balance >= Withdrawal_amount: 
             self.balance -= Withdrawal_amount
             print("Withdrew:", Withdrawal_amount, "\nBalance remaining:", self.balance)
