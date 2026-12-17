@@ -17,10 +17,9 @@ guess  = get_valid_response("Please make your first guess: ")
 while guess != random_int:
     if guess > random_int:
         print("Your guess was too high!")
-        guess = get_valid_response("Please guess again: ")
     else:
         print("Your guess was too low!")
-        guess = get_valid_response("Please guess again: ")
+    guess = get_valid_response("Please guess again: ")
 print("Thats correct!! You win!")
     
 
