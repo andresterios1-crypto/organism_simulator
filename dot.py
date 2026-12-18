@@ -11,6 +11,17 @@ y = 300
 
 clock = pygame.time.Clock()
 
+def keep_in_boundaries(x, y, y_boundary, x_boundary):
+    if x < 0:
+        x = 0
+    if y < 0:
+        y = 0
+    if x > x_boundary:
+        x = x_boundary
+    if y > y_boundary:
+        y = y_boundary
+    return x, y
+
 while running:
 
 
@@ -24,7 +35,8 @@ while running:
         y -= 3
     if keys[pygame.K_DOWN]:
         y += 3
-    
+    x,y = keep_in_boundaries(x, y, 600, 800)
+  
     clock.tick(60)
     pygame.draw.circle(screen, (100, 100, 100), (x, y), 10)
     pygame.display.flip()
